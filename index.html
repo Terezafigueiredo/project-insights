@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Project Insights — dashboard executivo de portfólio de projetos, com importação local de planilhas XLSX.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Project Insights — Dashboard Executivo de Projetos</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233B1F5E'/%3E%3Cpath d='M16 7l9 9-9 9-9-9z' fill='none' stroke='%23C9A24B' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <strong>Project Insights</strong>
+        <small>Dashboard Executivo de Projetos</small>
+      </div>
+    </div>
+    <span class="demo-badge" id="demoBadge" hidden>Dados fictícios para fins demonstrativos</span>
+    <div class="actions">
+      <input type="file" id="file" accept=".xlsx" hidden>
+      <button class="btn primary" id="btnImport" type="button">Importar planilha</button>
+      <button class="btn ghost" id="btnDemo" type="button">Dados de exemplo</button>
+      <a class="btn ghost" id="btnXlsx" href="data/projetos_ficticios.xlsx" download>Baixar planilha fictícia</a>
+      <button class="btn ghost" id="btnCsv" type="button" hidden>Exportar CSV</button>
+      <button class="btn ghost" id="btnPrint" type="button" hidden>Imprimir / PDF</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro" id="intro">
+    <p class="eyebrow">Portfólio de projetos de tecnologia</p>
+    <h1>Uma visão executiva de todo o portfólio, a partir de uma planilha.</h1>
+    <p class="lead">Importe a planilha <b>.xlsx</b> de projetos e acompanhe status, entregas, prazos e equipes em um só lugar. O processamento acontece no seu navegador: nenhum dado é enviado para servidores.</p>
+    <div class="intro-actions">
+      <button class="btn primary lg" id="btnImport2" type="button">Importar planilha</button>
+      <button class="btn ghost lg" id="btnDemo2" type="button">Ver com dados de exemplo →</button>
+      <a class="btn ghost lg" href="data/projetos_ficticios.xlsx" download>Baixar planilha fictícia</a>
+    </div>
+    <p class="hint">A planilha precisa de uma linha de cabeçalho com, no mínimo, <b>ID</b> ou <b>Projeto</b>. Veja o <a href="https://github.com/Terezafigueiredo/project-insights/blob/main/docs/DICIONARIO_DE_DADOS.md">dicionário de dados</a>.</p>
+  </section>
+
+  <div id="msg" class="msg" role="status" aria-live="polite"></div>
+
+  <section id="panel" hidden>
+    <div class="meta">
+      <details class="audit"><summary id="auditSummary"></summary><div id="auditBody"></div></details>
+      <label class="ref">Data de referência <input type="date" id="ref"></label>
+    </div>
+
+    <form class="filters" id="filters">
+      <label class="search"><span>Pesquisar</span><input id="q" type="search" placeholder="Nome, ID ou andamento" autocomplete="off"></label>
+      <div id="selects" class="selects"></div>
+      <button type="button" class="btn ghost" id="btnClear">Limpar filtros</button>
+    </form>
+    <div class="chips" id="chips"></div>
+
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+    <div id="out" class="out"></div>
+  </section>
+</main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-bg" data-close></div>
+  <article class="drawer-card" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <button class="close" type="button" data-close aria-label="Fechar detalhes">×</button>
+    <div id="drawerBody"></div>
+  </article>
+</aside>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<footer class="foot wrap">Project Insights · projeto de portfólio de <a href="https://github.com/Terezafigueiredo">Tereza Figueiredo</a> · processamento 100% local no navegador · <a href="https://github.com/Terezafigueiredo/project-insights">código-fonte</a></footer>
+
+<script src="js/demo-data.js"></script>
+<script src="js/xlsx-reader.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

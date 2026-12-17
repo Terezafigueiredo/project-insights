@@ -1,0 +1,55 @@
+1
+00:00:00,350 --> 00:00:02,000
+Mais de 400 projetos.
+
+2
+00:00:01,850 --> 00:00:03,500
+Uma demanda de última hora.
+
+3
+00:00:03,350 --> 00:00:05,900
+Uma entrega antes do recesso.
+
+4
+00:00:06,400 --> 00:00:12,800
+Quais informações realmente importam para a gestão?
+
+5
+00:00:13,400 --> 00:00:20,800
+Extração, tratamento e transformação dos dados
+
+6
+00:00:21,500 --> 00:00:29,800
+Uma visão executiva de todo o portfólio.
+
+7
+00:00:30,300 --> 00:00:33,200
+Importação da planilha XLSX, direto no navegador
+
+8
+00:00:33,400 --> 00:00:35,900
+Filtros integrados: um clique filtra a equipe
+
+9
+00:00:36,000 --> 00:00:38,300
+Backlog da equipe em destaque
+
+10
+00:00:38,500 --> 00:00:41,700
+Comparação de entregas entre equipes
+
+11
+00:00:41,900 --> 00:00:45,600
+Prazos vencidos e média de dias de prorrogação
+
+12
+00:00:45,800 --> 00:00:49,700
+Detalhamento individual de cada projeto
+
+13
+00:00:50,300 --> 00:00:56,800
+De centenas de registros a uma visão estratégica.
+
+14
+00:00:57,300 --> 00:01:00,000
+Tereza Figueiredo · github.com/Terezafigueiredo

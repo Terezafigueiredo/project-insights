@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="48" viewBox="0 0 230 48" role="img" aria-label="Ver demonstração">
+  <rect x="1" y="1" width="228" height="46" rx="12" fill="#5B2D8E" stroke="#C29A3F" stroke-width="1.5"/>
+  <text x="24" y="30" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E9D7A8">▶</text>
+  <text x="44" y="30" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Ver demonstração</text>
+</svg>

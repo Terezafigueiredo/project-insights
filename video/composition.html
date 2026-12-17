@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Project Insights — composição do vídeo (1080×1350)</title>
+<link rel="stylesheet" href="composition.css">
+</head>
+<body>
+<div id="stage">
+  <!-- Cena 1, 2 e 6: planilha fictícia recriada em HTML -->
+  <section id="sheetScene" class="layer">
+    <div id="sheetCam">
+      <div class="sheet-app">
+        <div class="sheet-bar"><span class="file">projetos_ficticios.xlsx</span><span class="fx">fx</span><span class="formula">Status</span></div>
+        <div class="sheet-view"><table id="sheet"></table></div>
+      </div>
+    </div>
+    <div id="colTags"></div>
+    <div class="scrim" id="scrim"></div>
+    <div id="hook" class="hook">
+      <p data-in="0.35">Mais de 400 projetos.</p>
+      <p data-in="1.85">Uma demanda de última hora.</p>
+      <p data-in="3.35" class="gold">Uma entrega antes do recesso.</p>
+    </div>
+  </section>
+
+  <!-- Cena 3: ETL -->
+  <section id="etlScene" class="layer dark">
+    <h2 class="etl-title"><small>ETL</small>Do dado bruto ao indicador</h2>
+    <div class="etl">
+      <article class="step" id="st1"><span class="num">1</span><div><h3>Extração</h3><p>projetos_ficticios.xlsx · <b id="etlRows">0</b> linhas · 16 colunas</p>
+        <div class="fields" id="etlFields"></div></div></article>
+      <article class="step" id="st2"><span class="num">2</span><div><h3>Tratamento</h3><ul id="etlChecks">
+        <li>Datas convertidas para um único formato</li><li>Status padronizados em 5 situações</li>
+        <li>Percentuais normalizados de 0 a 100</li><li>IDs repetidos e linhas vazias verificados</li></ul></div></article>
+      <article class="step" id="st3"><span class="num">3</span><div><h3>Transformação</h3><div class="ind" id="etlInd"></div></div></article>
+    </div>
+    <div class="flow" id="flow"><i></i><i></i><i></i></div>
+  </section>
+
+  <!-- Cenas 4 e 5: dashboard real (iframe) -->
+  <section id="dashScene" class="layer">
+    <div id="cam">
+      <div class="win" id="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>project-insights · dashboard</span></div>
+        <iframe id="app" title="Project Insights" src="../index.html?video" scrolling="no"></iframe>
+      </div>
+    </div>
+    <div id="toast" class="toast"><b>✓</b><div><strong>projetos_ficticios.xlsx</strong><small id="toastTxt">Lendo planilha…</small></div></div>
+  </section>
+
+  <!-- Cena 6: comparação -->
+  <section id="cmpScene" class="layer">
+    <div class="cmp-label l"><small>Antes</small>450 linhas × 16 colunas</div>
+    <div class="cmp-label r"><small>Depois</small>Visão executiva</div>
+    <div class="cmp-sheet"><div class="cmp-sheet-in"><table id="sheetMini"></table></div></div>
+    <div class="cmp-arrow">→</div>
+  </section>
+
+  <!-- Cena 7: assinatura -->
+  <section id="sigScene" class="layer dark">
+    <div class="sig">
+      <span class="sig-mark"></span>
+      <h1>Tereza Figueiredo</h1>
+      <p class="role">Data Analytics <i>|</i> Automation <i>|</i> Software Development</p>
+      <p class="gh">github.com/Terezafigueiredo</p>
+      <p class="proj">Project Insights — Dashboard Executivo de Projetos</p>
+    </div>
+  </section>
+
+  <div id="topfade" class="topfade"></div>
+  <div id="brand" class="brand"><span></span>Project Insights</div>
+  <div id="badge" class="badge">Dados fictícios para fins demonstrativos</div>
+  <div id="caption" class="caption"><span id="capTxt"></span></div>
+  <div id="cursor" class="cursor"><i class="ring"></i><svg viewBox="0 0 28 34" width="34" height="41"><path d="M3 2l21 18-9.5 1.2 5.6 10.4-4.4 2.2-5.4-10.6L3 30z" fill="#fff" stroke="#1E0F33" stroke-width="2" stroke-linejoin="round"/></svg></div>
+</div>
+<script src="../js/demo-data.js"></script>
+<script src="composition.js"></script>
+</body>
+</html>
